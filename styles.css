@@ -1,0 +1,170 @@
+
+* {
+    user-select: none;
+}
+
+:root {
+    color-scheme: dark;
+    --card: #3a3f4e;
+    --line: #4a5061;
+    --ink: #fff;
+    --mut: #b9bdc9;
+    --or: #ffab2e;
+    --am: #f0d405
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #343947, #1d202a 75%);
+    color: var(--ink);
+    font: 15px/1.4 "Open Sans", "Segoe UI", system-ui, sans-serif
+}
+
+main {
+    max-width: 720px;
+    margin: auto;
+    padding: 24px
+}
+
+.parte,
+.tag {
+    color: var(--or);
+    font-weight: 700;
+    font-size: .8rem
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 2rem
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background: #2c303c;
+    padding: 8px 0;
+    font-weight: 700
+}
+
+progress {
+    appearance: none;
+    width: 100%;
+    height: 11px;
+    border: 0;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #8a7456
+}
+
+progress::-webkit-progress-bar {
+    background: #8a7456
+}
+
+progress::-webkit-progress-value {
+    background: var(--or)
+}
+
+progress::-moz-progress-bar {
+    background: var(--or)
+}
+
+fieldset {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin: 20px 0;
+    padding: 22px;
+    min-width: 0
+}
+
+legend {
+    float: left;
+    width: 100%;
+    font-weight: 800;
+    font-size: 1.3rem;
+    padding: 0
+}
+
+legend+* {
+    clear: both
+}
+
+label {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #2c303c;
+    font-weight: 700;
+    cursor: pointer
+}
+
+label:has(:checked) {
+    border-color: var(--or)
+}
+
+input {
+    accent-color: var(--or)
+}
+
+input[type=range] {
+    width: 100%
+}
+
+.desc {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--or)
+}
+
+.num {
+    text-align: center;
+    color: var(--mut)
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px
+}
+
+button {
+    font: inherit;
+    font-weight: 800;
+    background: var(--or);
+    color: #1d202a;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px 24px;
+    cursor: pointer
+}
+
+button:disabled {
+    opacity: .4;
+    cursor: default
+}
+
+#anterior {
+    background: var(--card);
+    color: var(--ink)
+}
+
+#siguiente {
+    margin-left: auto
+}
+
+#help_text {
+    color: #929292;
+}
+
+h3 {
+    margin: 24px 0 0;
+    font-size: 1.05rem;
+    border-top: 1px solid var(--line);
+    padding-top: 16px
+}
